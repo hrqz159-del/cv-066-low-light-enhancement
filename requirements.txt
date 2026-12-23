@@ -1,0 +1,10 @@
+numpy>=1.24.0
+opencv-python>=4.8.0
+scikit-image>=0.21.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
+requests>=2.31.0
+reportlab>=4.0.0
+pypdf>=4.0.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
